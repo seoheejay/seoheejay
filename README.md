@@ -2,6 +2,8 @@
 
 백엔드와 업무 자동화를 중심으로, 웹·모바일까지 직접 만들어 보며 공부하고 있습니다.
 
+📂 **Portfolio** · [seoheejay.github.io](https://seoheejay.github.io)
+
 ## 🛠 Tech Stack
 
 | 분야 | 기술 |
