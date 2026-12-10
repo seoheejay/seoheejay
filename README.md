@@ -16,6 +16,7 @@
 
 | 프로젝트 | 설명 | 스택 |
 |---|---|---|
+| [rpa-tool](https://github.com/seoheejay/rpa-tool) | 노드 캔버스로 워크플로우를 조립·실행하는 RPA 도구 (요구사항·설계 문서 포함) | React Flow, FastAPI, LangGraph, C# Playwright |
 | [newsflow](https://github.com/seoheejay/newsflow) | 키워드 기반 RSS 뉴스를 수집·중복 제거해 매일 메일로 보내는 자동화 서비스 | FastAPI, Celery, React, MySQL |
 | [TIL_application](https://github.com/seoheejay/TIL_application) | 클린 아키텍처로 만든 TIL 노트 앱 (JWT 인증, 태그·검색) | FastAPI, SQLAlchemy, React |
 | [enrollment](https://github.com/seoheejay/enrollment) | 비관적 락으로 정원 동시성을 제어하는 수강 신청 API | Spring Boot, JPA |
